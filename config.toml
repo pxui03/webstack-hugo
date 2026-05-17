@@ -1,0 +1,52 @@
+locale = "zh-CN"  # 替换废弃的 languageCode
+title = "Bluqra 网址导航"
+theme = "WebStack-Hugo"
+relativeURLs          = true
+canonifyURLs          = false
+preserveTaxonomyNames = true
+disablePathToLower = true
+hasCJKLanguage = true
+publishDir = "public"
+
+# 修复新版 Hugo 报错，让样式正常加载（必加！）
+ignoreErrors = ["error-missing-layout"]
+
+[params]
+    author        = "Bluqra"
+    description   = "Bluqra 常用网址导航"
+    upload        = ""
+    about         = "./about"
+    repository    = ""
+    enablePreLoad = true
+    textPreLoad   = "Bluqra 网址导航"
+    expandSidebar = false
+    logosPath     = "assets/images/logos"
+    defaultLogo   = "assets/images/logos/default.webp"
+    nightMode     = false
+    yiyan         = false
+    fancybox      = true
+
+[params.seo]
+    baiduhmid       = ""
+    baiduSiteVer    = ""
+    tj51laid        = ""
+    tj51lack        = ""
+    GoogleAdsClient = ""
+
+[params.qweather]
+    key = ""
+
+[params.images]
+    favicon           = "assets/images/favicon.svg"
+    searchImageL      = "assets/images/nav-modern-bg.svg"
+    searchImageD      = "assets/images/nav-modern-bg.svg"
+    logoExpandLight   = "assets/images/favicon.svg"
+    logoExpandDark    = "assets/images/favicon.svg"
+    logoCollapseLight = "assets/images/favicon.svg"
+    logoCollapseDark  = "assets/images/favicon.svg"
+
+[markup.goldmark.renderer]
+    unsafe = true
+
+[params.footer]
+    copyright = '&copy; {year} [web.bluqra.com](https://web.bluqra.com/)'

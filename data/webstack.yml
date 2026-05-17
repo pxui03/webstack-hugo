@@ -1,0 +1,721 @@
+---
+
+- taxonomy: 搜索入口
+  icon: fas fa-search
+  links:
+    - title: 百度
+      logo: https://icons.duckduckgo.com/ip3/baidu.com.ico
+      url: https://www.baidu.com/
+      description: 百度搜索。
+    - title: 谷歌
+      logo: https://icons.duckduckgo.com/ip3/google.com.ico
+      url: https://www.google.com/
+      description: Google 搜索。
+    - title: 必应
+      logo: https://icons.duckduckgo.com/ip3/bing.com.ico
+      url: https://www.bing.com/
+      description: Microsoft Bing 搜索。
+    - title: DuckDuckGo
+      logo: https://icons.duckduckgo.com/ip3/duckduckgo.com.ico
+      url: https://duckduckgo.com/
+      description: 注重隐私的搜索引擎。
+
+- taxonomy: AI 工具
+  icon: fas fa-robot
+  links:
+    - title: ChatGPT
+      logo: https://icons.duckduckgo.com/ip3/chatgpt.com.ico
+      url: https://chatgpt.com/
+      description: OpenAI ChatGPT。
+    - title: Claude
+      logo: https://icons.duckduckgo.com/ip3/claude.ai.ico
+      url: https://claude.ai/
+      description: Anthropic Claude。
+    - title: Gemini
+      logo: https://icons.duckduckgo.com/ip3/gemini.google.com.ico
+      url: https://gemini.google.com/
+      description: Google Gemini。
+    - title: Perplexity
+      logo: https://icons.duckduckgo.com/ip3/perplexity.ai.ico
+      url: https://www.perplexity.ai/
+      description: AI 搜索与问答工具。
+    - title: Poe
+      logo: https://icons.duckduckgo.com/ip3/poe.com.ico
+      url: https://poe.com/
+      description: 多模型 AI 对话平台。
+    - title: Grok
+      logo: https://icons.duckduckgo.com/ip3/grok.com.ico
+      url: https://grok.com/
+      description: xAI Grok。
+    - title: DeepSeek
+      logo: https://favicon.im/deepseek.com
+      url: https://chat.deepseek.com/
+      description: DeepSeek AI 助手。
+    - title: Kimi
+      logo: https://icons.duckduckgo.com/ip3/kimi.moonshot.cn.ico
+      url: https://kimi.moonshot.cn/
+      description: 月之暗面 Kimi。
+    - title: 豆包
+      logo: https://icons.duckduckgo.com/ip3/doubao.com.ico
+      url: https://www.doubao.com/
+      description: 字节跳动 AI 助手。
+    - title: 通义千问
+      logo: https://favicon.im/qianwen.aliyun.com
+      url: https://tongyi.aliyun.com/
+      description: 阿里通义千问。
+    - title: 文心一言
+      logo: https://icons.duckduckgo.com/ip3/yiyan.baidu.com.ico
+      url: https://yiyan.baidu.com/
+      description: 百度文心一言。
+    - title: 腾讯元宝
+      logo: https://icons.duckduckgo.com/ip3/yuanbao.tencent.com.ico
+      url: https://yuanbao.tencent.com/
+      description: 腾讯 AI 助手。
+    - title: 讯飞星火
+      logo: https://icons.duckduckgo.com/ip3/xinghuo.xfyun.cn.ico
+      url: https://xinghuo.xfyun.cn/
+      description: 科大讯飞星火大模型。
+    - title: 智谱清言
+      logo: https://icons.duckduckgo.com/ip3/chatglm.cn.ico
+      url: https://chatglm.cn/
+      description: 智谱 AI 助手。
+
+- taxonomy: 社交媒体
+  icon: fas fa-users
+  links:
+    - title: 微信公众平台
+      logo: https://favicon.im/mp.weixin.qq.com
+      url: https://mp.weixin.qq.com/
+      description: 微信公众号内容与管理平台。
+    - title: 微博
+      logo: https://icons.duckduckgo.com/ip3/weibo.com.ico
+      url: https://weibo.com/
+      description: 新浪微博。
+    - title: 抖音
+      logo: https://www.douyin.com/favicon.ico
+      url: https://www.douyin.com/
+      description: 抖音网页版。
+    - title: 小红书
+      logo: https://icons.duckduckgo.com/ip3/xiaohongshu.com.ico
+      url: https://www.xiaohongshu.com/
+      description: 小红书。
+    - title: 知乎
+      logo: https://favicon.im/zhihu.com
+      url: https://www.zhihu.com/
+      description: 中文问答与社区平台。
+    - title: 豆瓣
+      logo: https://favicon.im/douban.com
+      url: https://www.douban.com/
+      description: 书影音与兴趣社区。
+    - title: X
+      logo: https://icons.duckduckgo.com/ip3/x.com.ico
+      url: https://x.com/
+      description: X 社交平台。
+    - title: Instagram
+      logo: https://icons.duckduckgo.com/ip3/instagram.com.ico
+      url: https://www.instagram.com/
+      description: 图片与短视频社交平台。
+    - title: Facebook
+      logo: https://icons.duckduckgo.com/ip3/facebook.com.ico
+      url: https://www.facebook.com/
+      description: 全球社交网络平台。
+    - title: Threads
+      logo: https://icons.duckduckgo.com/ip3/threads.net.ico
+      url: https://www.threads.net/
+      description: Meta 旗下文字社交平台。
+    - title: LinkedIn
+      logo: https://icons.duckduckgo.com/ip3/linkedin.com.ico
+      url: https://www.linkedin.com/
+      description: 职业社交网络。
+    - title: Telegram
+      logo: https://icons.duckduckgo.com/ip3/web.telegram.org.ico
+      url: https://web.telegram.org/
+      description: Telegram 网页版。
+    - title: Discord
+      logo: https://icons.duckduckgo.com/ip3/discord.com.ico
+      url: https://discord.com/app
+      description: 社群聊天与语音平台。
+
+- taxonomy: 邮箱服务
+  icon: fas fa-envelope
+  links:
+    - title: Gmail
+      logo: https://icons.duckduckgo.com/ip3/mail.google.com.ico
+      url: https://mail.google.com/
+      description: Google 邮箱。
+    - title: Outlook
+      logo: https://icons.duckduckgo.com/ip3/outlook.live.com.ico
+      url: https://outlook.live.com/mail/
+      description: Microsoft Outlook 邮箱。
+    - title: Yahoo Mail
+      logo: https://icons.duckduckgo.com/ip3/mail.yahoo.com.ico
+      url: https://mail.yahoo.com/
+      description: Yahoo 邮箱。
+    - title: Proton Mail
+      logo: https://icons.duckduckgo.com/ip3/mail.proton.me.ico
+      url: https://mail.proton.me/
+      description: 注重隐私与加密的邮箱服务。
+    - title: iCloud Mail
+      logo: https://icons.duckduckgo.com/ip3/icloud.com.ico
+      url: https://www.icloud.com/mail/
+      description: Apple iCloud 邮箱。
+    - title: QQ 邮箱
+      logo: https://icons.duckduckgo.com/ip3/mail.qq.com.ico
+      url: https://mail.qq.com/
+      description: 腾讯 QQ 邮箱。
+    - title: 163 邮箱
+      logo: https://favicon.im/mail.163.com
+      url: https://mail.163.com/
+      description: 网易 163 邮箱。
+    - title: 126 邮箱
+      logo: https://favicon.im/mail.126.com
+      url: https://mail.126.com/
+      description: 网易 126 邮箱。
+    - title: 新浪邮箱
+      logo: https://favicon.im/mail.sina.com.cn
+      url: https://mail.sina.com.cn/
+      description: 新浪邮箱。
+    - title: 阿里邮箱
+      logo: https://icons.duckduckgo.com/ip3/mail.aliyun.com.ico
+      url: https://mail.aliyun.com/
+      description: 阿里邮箱。
+
+- taxonomy: 笔记文档
+  icon: fas fa-pen-nib
+  links:
+    - title: WPS 便签
+      logo: https://icons.duckduckgo.com/ip3/note.wps.cn.ico
+      url: https://note.wps.cn/
+      description: WPS 便签。
+    - title: WPS 云文档
+      logo: https://favicon.im/kdocs.cn
+      url: https://www.kdocs.cn/
+      description: 金山文档与在线协作。
+    - title: 语雀
+      logo: https://icons.duckduckgo.com/ip3/yuque.com.ico
+      url: https://www.yuque.com/
+      description: 知识库与团队文档平台。
+    - title: 飞书文档
+      logo: https://icons.duckduckgo.com/ip3/docs.feishu.cn.ico
+      url: https://docs.feishu.cn/
+      description: 飞书在线文档。
+    - title: 腾讯文档
+      logo: https://icons.duckduckgo.com/ip3/docs.qq.com.ico
+      url: https://docs.qq.com/
+      description: 腾讯在线文档。
+    - title: 石墨文档
+      logo: https://icons.duckduckgo.com/ip3/shimo.im.ico
+      url: https://shimo.im/
+      description: 在线文档与协作。
+    - title: 有道云笔记
+      logo: https://icons.duckduckgo.com/ip3/note.youdao.com.ico
+      url: https://note.youdao.com/
+      description: 网易有道云笔记。
+    - title: Notion
+      logo: https://icons.duckduckgo.com/ip3/notion.so.ico
+      url: https://www.notion.so/
+      description: 笔记、知识库与项目管理工具。
+    - title: Evernote
+      logo: https://favicon.im/evernote.com
+      url: https://www.evernote.com/
+      description: 海外笔记与资料管理工具。
+    - title: OneNote
+      logo: https://icons.duckduckgo.com/ip3/onenote.com.ico
+      url: https://www.onenote.com/
+      description: Microsoft OneNote。
+    - title: Google Keep
+      logo: https://icons.duckduckgo.com/ip3/keep.google.com.ico
+      url: https://keep.google.com/
+      description: Google 便签。
+    - title: Google Docs
+      logo: https://icons.duckduckgo.com/ip3/docs.google.com.ico
+      url: https://docs.google.com/
+      description: Google 在线文档。
+    - title: Dropbox Paper
+      logo: https://favicon.im/dropbox.com
+      url: https://paper.dropbox.com/
+      description: Dropbox 在线文档工具。
+
+- taxonomy: 翻译工具
+  icon: fas fa-language
+  links:
+    - title: Google 翻译
+      logo: https://icons.duckduckgo.com/ip3/translate.google.com.ico
+      url: https://translate.google.com/
+      description: Google 在线翻译。
+    - title: DeepL
+      logo: https://icons.duckduckgo.com/ip3/deepl.com.ico
+      url: https://www.deepl.com/translator
+      description: DeepL 翻译。
+    - title: 百度翻译
+      logo: https://icons.duckduckgo.com/ip3/fanyi.baidu.com.ico
+      url: https://fanyi.baidu.com/
+      description: 百度在线翻译。
+    - title: 有道翻译
+      logo: https://icons.duckduckgo.com/ip3/fanyi.youdao.com.ico
+      url: https://fanyi.youdao.com/
+      description: 网易有道翻译。
+    - title: 必应翻译
+      logo: https://icons.duckduckgo.com/ip3/bing.com.ico
+      url: https://www.bing.com/translator
+      description: Microsoft Translator。
+    - title: 腾讯交互翻译
+      logo: https://icons.duckduckgo.com/ip3/transmart.qq.com.ico
+      url: https://transmart.qq.com/
+      description: 腾讯 TranSmart。
+    - title: 彩云小译
+      logo: https://icons.duckduckgo.com/ip3/fanyi.caiyunapp.com.ico
+      url: https://fanyi.caiyunapp.com/
+      description: 彩云在线翻译。
+    - title: Papago
+      logo: https://icons.duckduckgo.com/ip3/papago.naver.com.ico
+      url: https://papago.naver.com/
+      description: Naver Papago 翻译。
+
+- taxonomy: 视频内容
+  icon: fas fa-play-circle
+  links:
+    - title: YouTube
+      logo: https://icons.duckduckgo.com/ip3/youtube.com.ico
+      url: https://www.youtube.com/
+      description: YouTube 视频平台。
+    - title: 哔哩哔哩
+      logo: https://icons.duckduckgo.com/ip3/bilibili.com.ico
+      url: https://www.bilibili.com/
+      description: Bilibili 视频社区。
+    - title: 腾讯视频
+      logo: https://icons.duckduckgo.com/ip3/v.qq.com.ico
+      url: https://v.qq.com/
+      description: 腾讯视频。
+    - title: 爱奇艺
+      logo: https://favicon.im/iqiyi.com
+      url: https://www.iqiyi.com/
+      description: 爱奇艺在线视频。
+    - title: 优酷
+      logo: youku.png
+      url: https://www.youku.com/
+      description: 优酷视频。
+    - title: Netflix
+      logo: https://icons.duckduckgo.com/ip3/netflix.com.ico
+      url: https://www.netflix.com/
+      description: 海外流媒体平台。
+    - title: Twitch
+      logo: https://icons.duckduckgo.com/ip3/twitch.tv.ico
+      url: https://www.twitch.tv/
+      description: 直播与游戏内容平台。
+
+- taxonomy: 音乐平台
+  icon: fas fa-music
+  links:
+    - title: 网易云音乐
+      logo: https://icons.duckduckgo.com/ip3/music.163.com.ico
+      url: https://music.163.com/
+      description: 网易云音乐。
+    - title: QQ 音乐
+      logo: https://favicon.im/y.qq.com
+      url: https://y.qq.com/
+      description: 腾讯 QQ 音乐。
+    - title: 酷狗音乐
+      logo: https://favicon.im/kugou.com
+      url: https://www.kugou.com/
+      description: 酷狗音乐。
+    - title: 酷我音乐
+      logo: https://icons.duckduckgo.com/ip3/kuwo.cn.ico
+      url: https://www.kuwo.cn/
+      description: 酷我音乐。
+    - title: Spotify
+      logo: https://icons.duckduckgo.com/ip3/open.spotify.com.ico
+      url: https://open.spotify.com/
+      description: Spotify 音乐平台。
+    - title: Apple Music
+      logo: https://icons.duckduckgo.com/ip3/music.apple.com.ico
+      url: https://music.apple.com/
+      description: Apple Music。
+    - title: YouTube Music
+      logo: https://icons.duckduckgo.com/ip3/music.youtube.com.ico
+      url: https://music.youtube.com/
+      description: YouTube Music。
+    - title: SoundCloud
+      logo: https://icons.duckduckgo.com/ip3/soundcloud.com.ico
+      url: https://soundcloud.com/
+      description: 音乐分享平台。
+    - title: Bandcamp
+      logo: https://icons.duckduckgo.com/ip3/bandcamp.com.ico
+      url: https://bandcamp.com/
+      description: 独立音乐平台。
+    - title: Deezer
+      logo: https://icons.duckduckgo.com/ip3/deezer.com.ico
+      url: https://www.deezer.com/
+      description: 全球音乐流媒体服务。
+
+- taxonomy: 网盘存储
+  icon: fas fa-hdd
+  links:
+    - title: 百度网盘
+      logo: https://icons.duckduckgo.com/ip3/pan.baidu.com.ico
+      url: https://pan.baidu.com/
+      description: 百度云存储服务。
+    - title: 阿里云盘
+      logo: https://favicon.im/alipan.com
+      url: https://www.alipan.com/
+      description: 阿里云盘。
+    - title: 夸克网盘
+      logo: https://icons.duckduckgo.com/ip3/pan.quark.cn.ico
+      url: https://pan.quark.cn/
+      description: 夸克网盘。
+    - title: 115 网盘
+      logo: https://icons.duckduckgo.com/ip3/115.com.ico
+      url: https://115.com/
+      description: 115 网盘。
+    - title: 迅雷云盘
+      logo: https://icons.duckduckgo.com/ip3/pan.xunlei.com.ico
+      url: https://pan.xunlei.com/
+      description: 迅雷云盘。
+    - title: 天翼云盘
+      logo: https://icons.duckduckgo.com/ip3/cloud.189.cn.ico
+      url: https://cloud.189.cn/
+      description: 中国电信天翼云盘。
+    - title: 蓝奏云
+      logo: https://icons.duckduckgo.com/ip3/lanzou.com.ico
+      url: https://www.lanzou.com/
+      description: 文件分享网盘。
+    - title: Google Drive
+      logo: https://icons.duckduckgo.com/ip3/drive.google.com.ico
+      url: https://drive.google.com/
+      description: Google 云端硬盘。
+    - title: OneDrive
+      logo: https://icons.duckduckgo.com/ip3/onedrive.live.com.ico
+      url: https://onedrive.live.com/
+      description: Microsoft OneDrive。
+    - title: Dropbox
+      logo: https://icons.duckduckgo.com/ip3/dropbox.com.ico
+      url: https://www.dropbox.com/
+      description: Dropbox 云存储。
+    - title: MEGA
+      logo: https://icons.duckduckgo.com/ip3/mega.io.ico
+      url: https://mega.io/
+      description: 加密云存储。
+    - title: Box
+      logo: https://icons.duckduckgo.com/ip3/box.com.ico
+      url: https://www.box.com/
+      description: 企业云内容管理与存储。
+    - title: pCloud
+      logo: https://icons.duckduckgo.com/ip3/pcloud.com.ico
+      url: https://www.pcloud.com/
+      description: 海外云存储服务。
+
+- taxonomy: 免费图片
+  icon: fas fa-images
+  links:
+    - title: Unsplash
+      logo: https://icons.duckduckgo.com/ip3/unsplash.com.ico
+      url: https://unsplash.com/
+      description: 免费高质量摄影图片。
+    - title: Pexels
+      logo: https://icons.duckduckgo.com/ip3/pexels.com.ico
+      url: https://www.pexels.com/
+      description: 免费图片与视频素材。
+    - title: Pixabay
+      logo: https://icons.duckduckgo.com/ip3/pixabay.com.ico
+      url: https://pixabay.com/
+      description: 免费图片、插画与视频素材。
+    - title: Freepik
+      logo: https://icons.duckduckgo.com/ip3/freepik.com.ico
+      url: https://www.freepik.com/
+      description: 图片、矢量与设计素材。
+    - title: StockSnap
+      logo: https://icons.duckduckgo.com/ip3/stocksnap.io.ico
+      url: https://stocksnap.io/
+      description: 免费摄影图片。
+    - title: Burst
+      logo: https://icons.duckduckgo.com/ip3/shopify.com.ico
+      url: https://www.shopify.com/stock-photos
+      description: Shopify 免费图库。
+    - title: Gratisography
+      logo: https://icons.duckduckgo.com/ip3/gratisography.com.ico
+      url: https://gratisography.com/
+      description: 免费创意图库。
+    - title: Life of Pix
+      logo: https://icons.duckduckgo.com/ip3/lifeofpix.com.ico
+      url: https://www.lifeofpix.com/
+      description: 免费摄影图库。
+
+- taxonomy: 域名购买
+  icon: fas fa-globe
+  links:
+    - title: Namecheap
+      logo: https://icons.duckduckgo.com/ip3/namecheap.com.ico
+      url: https://www.namecheap.com/
+      description: 域名注册与主机服务。
+    - title: Porkbun
+      logo: https://icons.duckduckgo.com/ip3/porkbun.com.ico
+      url: https://porkbun.com/
+      description: 域名注册商。
+    - title: Cloudflare Registrar
+      logo: https://icons.duckduckgo.com/ip3/cloudflare.com.ico
+      url: https://www.cloudflare.com/products/registrar/
+      description: Cloudflare 域名注册。
+    - title: GoDaddy
+      logo: https://icons.duckduckgo.com/ip3/godaddy.com.ico
+      url: https://www.godaddy.com/
+      description: 域名注册与网站服务。
+    - title: Spaceship
+      logo: https://icons.duckduckgo.com/ip3/spaceship.com.ico
+      url: https://www.spaceship.com/
+      description: Namecheap 旗下域名与网站服务。
+    - title: Dynadot
+      logo: https://icons.duckduckgo.com/ip3/dynadot.com.ico
+      url: https://www.dynadot.com/
+      description: 域名注册与管理。
+    - title: NameSilo
+      logo: https://icons.duckduckgo.com/ip3/namesilo.com.ico
+      url: https://www.namesilo.com/
+      description: 域名注册商。
+    - title: 阿里云域名
+      logo: https://icons.duckduckgo.com/ip3/wanwang.aliyun.com.ico
+      url: https://wanwang.aliyun.com/
+      description: 阿里云域名服务。
+    - title: 腾讯云域名
+      logo: https://favicon.im/dnspod.cn
+      url: https://dnspod.cloud.tencent.com/
+      description: 腾讯云 DNSPod 域名服务。
+    - title: 西部数码
+      logo: https://favicon.im/west.cn
+      url: https://www.west.cn/
+      description: 国内域名与云服务商。
+
+- taxonomy: VPS 云服务器
+  icon: fas fa-server
+  links:
+    - title: CloudCone
+      logo: https://icons.duckduckgo.com/ip3/cloudcone.com.ico
+      url: https://cloudcone.com/
+      description: CloudCone 云服务器。
+    - title: Vultr
+      logo: https://favicon.im/vultr.com
+      url: https://www.vultr.com/
+      description: 全球云服务器平台。
+    - title: DigitalOcean
+      logo: https://icons.duckduckgo.com/ip3/digitalocean.com.ico
+      url: https://www.digitalocean.com/
+      description: 云服务器与开发者云平台。
+    - title: Linode
+      logo: https://icons.duckduckgo.com/ip3/linode.com.ico
+      url: https://www.linode.com/
+      description: Akamai Linode 云服务器。
+    - title: Hetzner
+      logo: https://icons.duckduckgo.com/ip3/hetzner.com.ico
+      url: https://www.hetzner.com/
+      description: 欧洲云服务器与独立服务器。
+    - title: OVHcloud
+      logo: https://icons.duckduckgo.com/ip3/ovhcloud.com.ico
+      url: https://www.ovhcloud.com/
+      description: 欧洲云计算与服务器服务商。
+    - title: RackNerd
+      logo: https://icons.duckduckgo.com/ip3/racknerd.com.ico
+      url: https://www.racknerd.com/
+      description: VPS 与独立服务器服务商。
+    - title: BandwagonHost
+      logo: bandwagonhost.svg
+      url: https://bandwagonhost.com/
+      description: 搬瓦工 VPS。
+    - title: Hostinger VPS
+      logo: https://icons.duckduckgo.com/ip3/hostinger.com.ico
+      url: https://www.hostinger.com/vps-hosting
+      description: Hostinger VPS 主机。
+    - title: AWS Lightsail
+      logo: https://icons.duckduckgo.com/ip3/aws.amazon.com.ico
+      url: https://aws.amazon.com/lightsail/
+      description: AWS 简化云服务器。
+    - title: Oracle Cloud
+      logo: https://icons.duckduckgo.com/ip3/oracle.com.ico
+      url: https://www.oracle.com/cloud/
+      description: Oracle 云服务。
+    - title: 阿里云 ECS
+      logo: https://icons.duckduckgo.com/ip3/aliyun.com.ico
+      url: https://www.aliyun.com/product/ecs
+      description: 阿里云云服务器 ECS。
+    - title: 腾讯云 CVM
+      logo: https://icons.duckduckgo.com/ip3/cloud.tencent.com.ico
+      url: https://cloud.tencent.com/product/cvm
+      description: 腾讯云云服务器。
+
+- taxonomy: 免费托管
+  icon: fas fa-rocket
+  links:
+    - title: Vercel
+      logo: https://icons.duckduckgo.com/ip3/vercel.com.ico
+      url: https://vercel.com/
+      description: 前端应用与静态网站托管。
+    - title: Netlify
+      logo: https://icons.duckduckgo.com/ip3/netlify.com.ico
+      url: https://www.netlify.com/
+      description: 静态网站与前端应用托管。
+    - title: Cloudflare Pages
+      logo: https://icons.duckduckgo.com/ip3/pages.cloudflare.com.ico
+      url: https://pages.cloudflare.com/
+      description: Cloudflare 静态网站托管。
+    - title: GitHub Pages
+      logo: https://icons.duckduckgo.com/ip3/github.com.ico
+      url: https://pages.github.com/
+      description: GitHub 免费静态网站托管。
+    - title: GitLab Pages
+      logo: https://icons.duckduckgo.com/ip3/gitlab.com.ico
+      url: https://docs.gitlab.com/user/project/pages/
+      description: GitLab 静态网站托管。
+    - title: Render
+      logo: https://favicon.im/render.com
+      url: https://render.com/
+      description: Web 服务与静态站点托管。
+    - title: Railway
+      logo: https://icons.duckduckgo.com/ip3/railway.com.ico
+      url: https://railway.com/
+      description: 应用部署与托管平台。
+    - title: Firebase Hosting
+      logo: https://icons.duckduckgo.com/ip3/firebase.google.com.ico
+      url: https://firebase.google.com/products/hosting
+      description: Google Firebase 静态与 Web 应用托管。
+    - title: Surge
+      logo: https://icons.duckduckgo.com/ip3/surge.sh.ico
+      url: https://surge.sh/
+      description: 静态网站发布工具。
+
+- taxonomy: 云服务
+  icon: fas fa-cloud
+  links:
+    - title: Cloudflare
+      logo: https://icons.duckduckgo.com/ip3/cloudflare.com.ico
+      url: https://www.cloudflare.com/
+      description: Cloudflare 网络与安全服务。
+    - title: 阿里云
+      logo: https://icons.duckduckgo.com/ip3/aliyun.com.ico
+      url: https://www.aliyun.com/
+      description: 阿里云。
+    - title: 腾讯云
+      logo: https://icons.duckduckgo.com/ip3/cloud.tencent.com.ico
+      url: https://cloud.tencent.com/
+      description: 腾讯云。
+    - title: AWS
+      logo: https://icons.duckduckgo.com/ip3/aws.amazon.com.ico
+      url: https://aws.amazon.com/
+      description: Amazon Web Services。
+    - title: Google Cloud
+      logo: https://icons.duckduckgo.com/ip3/cloud.google.com.ico
+      url: https://cloud.google.com/
+      description: Google Cloud。
+    - title: Microsoft Azure
+      logo: https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico
+      url: https://azure.microsoft.com/
+      description: Microsoft Azure。
+
+- taxonomy: 代码工具
+  icon: fas fa-code
+  links:
+    - title: VS Code
+      logo: https://icons.duckduckgo.com/ip3/code.visualstudio.com.ico
+      url: https://code.visualstudio.com/
+      description: Microsoft 代码编辑器。
+    - title: Cursor
+      logo: https://icons.duckduckgo.com/ip3/cursor.com.ico
+      url: https://cursor.com/
+      description: AI 代码编辑器。
+    - title: JetBrains
+      logo: https://icons.duckduckgo.com/ip3/jetbrains.com.ico
+      url: https://www.jetbrains.com/
+      description: JetBrains 开发工具。
+    - title: Replit
+      logo: https://icons.duckduckgo.com/ip3/replit.com.ico
+      url: https://replit.com/
+      description: 在线开发环境。
+    - title: StackBlitz
+      logo: https://favicon.im/stackblitz.com
+      url: https://stackblitz.com/
+      description: 在线前端开发环境。
+    - title: CodePen
+      logo: https://icons.duckduckgo.com/ip3/codepen.io.ico
+      url: https://codepen.io/
+      description: 前端代码演示平台。
+    - title: JSFiddle
+      logo: https://icons.duckduckgo.com/ip3/jsfiddle.net.ico
+      url: https://jsfiddle.net/
+      description: 在线前端代码调试。
+    - title: Docker Hub
+      logo: https://icons.duckduckgo.com/ip3/hub.docker.com.ico
+      url: https://hub.docker.com/
+      description: Docker 镜像仓库。
+    - title: npm
+      logo: https://icons.duckduckgo.com/ip3/npmjs.com.ico
+      url: https://www.npmjs.com/
+      description: JavaScript 包管理平台。
+    - title: PyPI
+      logo: https://icons.duckduckgo.com/ip3/pypi.org.ico
+      url: https://pypi.org/
+      description: Python 包索引。
+
+- taxonomy: 代码平台
+  icon: fab fa-github
+  links:
+    - title: GitHub
+      logo: https://icons.duckduckgo.com/ip3/github.com.ico
+      url: https://github.com/
+      description: 全球代码托管与协作平台。
+    - title: GitLab
+      logo: https://icons.duckduckgo.com/ip3/gitlab.com.ico
+      url: https://gitlab.com/
+      description: DevOps 与代码托管平台。
+    - title: Gitee
+      logo: https://icons.duckduckgo.com/ip3/gitee.com.ico
+      url: https://gitee.com/
+      description: 国内代码托管平台。
+    - title: Bitbucket
+      logo: https://icons.duckduckgo.com/ip3/bitbucket.org.ico
+      url: https://bitbucket.org/
+      description: Atlassian 代码托管平台。
+    - title: Codeberg
+      logo: https://icons.duckduckgo.com/ip3/codeberg.org.ico
+      url: https://codeberg.org/
+      description: 非营利开源代码托管平台。
+    - title: SourceForge
+      logo: https://icons.duckduckgo.com/ip3/sourceforge.net.ico
+      url: https://sourceforge.net/
+      description: 开源软件托管平台。
+
+- taxonomy: 技术论坛
+  icon: fas fa-comments
+  links:
+    - title: V2EX
+      logo: https://icons.duckduckgo.com/ip3/v2ex.com.ico
+      url: https://www.v2ex.com/
+      description: 创意工作者与开发者社区。
+    - title: Stack Overflow
+      logo: https://icons.duckduckgo.com/ip3/stackoverflow.com.ico
+      url: https://stackoverflow.com/
+      description: 程序员问答社区。
+    - title: Hacker News
+      logo: https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico
+      url: https://news.ycombinator.com/
+      description: 技术创业与开发者新闻社区。
+    - title: 掘金
+      logo: https://lf3-cdn-tos.bytescm.com/obj/static/xitu_juejin_web/static/favicons/favicon-32x32.png
+      url: https://juejin.cn/
+      description: 中文开发者社区。
+    - title: SegmentFault
+      logo: segmentfault.svg
+      url: https://segmentfault.com/
+      description: 中文技术问答社区。
+    - title: CSDN
+      logo: https://favicon.im/csdn.net
+      url: https://www.csdn.net/
+      description: 中文开发者内容社区。
+    - title: Linux.do
+      logo: https://icons.duckduckgo.com/ip3/linux.do.ico
+      url: https://linux.do/
+      description: 技术交流社区。
+    - title: LowEndTalk
+      logo: https://icons.duckduckgo.com/ip3/lowendtalk.com.ico
+      url: https://lowendtalk.com/
+      description: VPS 与主机讨论社区。
+    - title: HostLoc
+      logo: https://icons.duckduckgo.com/ip3/hostloc.com.ico
+      url: https://hostloc.com/
+      description: 主机与服务器交流论坛。

@@ -1,0 +1,16 @@
+# Hugo default output
+public/
+resources/
+.hugo_build.lock
+hugo.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Local env
+.env
