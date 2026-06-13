@@ -1,6 +1,6 @@
 # Bluqra WebStack
 
-一个基于 Hugo 的静态网址导航站，适合整理常用网站、开发资源和个人收藏，并可部署到 GitHub 或 Cloudflare Pages。
+一个静态网址导航站，基于 [WebStack-Hugo](https://github.com/shenweiyan/WebStack-Hugo) 修改。
 
 ## 项目说明
 
