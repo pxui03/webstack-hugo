@@ -4,47 +4,103 @@
   icon: fas fa-search
   links:
     - title: 百度
-      logo: https://icons.duckduckgo.com/ip3/baidu.com.ico
+      logo: https://favicon.im/baidu.com
       url: https://www.baidu.com/
       description: 百度搜索。
     - title: 谷歌
-      logo: https://icons.duckduckgo.com/ip3/google.com.ico
+      logo: https://favicon.im/google.com
       url: https://www.google.com/
       description: Google 搜索。
     - title: 必应
-      logo: https://icons.duckduckgo.com/ip3/bing.com.ico
+      logo: https://favicon.im/bing.com
       url: https://www.bing.com/
       description: Microsoft Bing 搜索。
     - title: DuckDuckGo
-      logo: https://icons.duckduckgo.com/ip3/duckduckgo.com.ico
+      logo: https://favicon.im/duckduckgo.com
       url: https://duckduckgo.com/
       description: 注重隐私的搜索引擎。
+
+- taxonomy: 个人网站
+  icon: fas fa-id-badge
+  links:
+    - title: Cloud Saver
+      logo: CloudSaver.svg
+      url: https://pan.250827.xyz/
+      description: 网盘搜索。
+    - title: Gallary
+      logo: https://a.favicon.im/home-gallery.org
+      url: http://gallary.250827.xyz/
+      description: 相册。
+    - title: 魔方公式
+      logo: https://favicon.im/cube.bluqra.com
+      url: https://cube.bluqra.com/
+      description: 三阶魔方 CFOP 公式库。
+    - title: Telegraph图床
+      logo: https://p1.meituan.net/csc/c195ee91001e783f39f41ffffbbcbd484286.ico
+      url: https://pic.250827.xyz/
+      description: Telegraph图床。
+
+- taxonomy: 地图导航
+  icon: fas fa-map-marked-alt
+  links:
+    - title: 高德地图
+      logo: https://favicon.im/amap.com
+      url: https://www.amap.com/
+      description: 高德在线地图与路线规划。
+    - title: 百度地图
+      logo: https://favicon.im/map.baidu.com
+      url: https://map.baidu.com/
+      description: 百度地图与地点搜索。
+    - title: 腾讯地图
+      logo: https://favicon.im/map.qq.com
+      url: https://map.qq.com/
+      description: 腾讯地图与出行路线。
+    - title: Google Maps
+      logo: https://favicon.im/maps.google.com
+      url: https://www.google.com/maps/
+      description: Google 地图与全球路线规划。
+    - title: Apple Maps
+      logo: https://favicon.im/maps.apple.com
+      url: https://maps.apple.com/
+      description: Apple 地图网页版入口。
+    - title: OpenStreetMap
+      logo: https://favicon.im/openstreetmap.org
+      url: https://www.openstreetmap.org/
+      description: 开源地图与地理数据平台。
+    - title: Bing Maps
+      logo: https://favicon.im/bing.com
+      url: https://www.bing.com/maps
+      description: Microsoft 在线地图服务。
+    - title: HERE WeGo
+      logo: https://favicon.im/here.com
+      url: https://wego.here.com/
+      description: HERE 地图与导航服务。
 
 - taxonomy: AI 工具
   icon: fas fa-robot
   links:
     - title: ChatGPT
-      logo: https://icons.duckduckgo.com/ip3/chatgpt.com.ico
+      logo: https://favicon.im/chatgpt.com
       url: https://chatgpt.com/
       description: OpenAI ChatGPT。
     - title: Claude
-      logo: https://icons.duckduckgo.com/ip3/claude.ai.ico
+      logo: https://favicon.im/claude.ai
       url: https://claude.ai/
       description: Anthropic Claude。
     - title: Gemini
-      logo: https://icons.duckduckgo.com/ip3/gemini.google.com.ico
+      logo: https://favicon.im/gemini.google.com
       url: https://gemini.google.com/
       description: Google Gemini。
     - title: Perplexity
-      logo: https://icons.duckduckgo.com/ip3/perplexity.ai.ico
+      logo: https://favicon.im/perplexity.ai
       url: https://www.perplexity.ai/
       description: AI 搜索与问答工具。
     - title: Poe
-      logo: https://icons.duckduckgo.com/ip3/poe.com.ico
+      logo: https://favicon.im/poe.com
       url: https://poe.com/
       description: 多模型 AI 对话平台。
     - title: Grok
-      logo: https://icons.duckduckgo.com/ip3/grok.com.ico
+      logo: https://favicon.im/grok.com
       url: https://grok.com/
       description: xAI Grok。
     - title: DeepSeek
@@ -52,11 +108,11 @@
       url: https://chat.deepseek.com/
       description: DeepSeek AI 助手。
     - title: Kimi
-      logo: https://icons.duckduckgo.com/ip3/kimi.moonshot.cn.ico
+      logo: https://favicon.im/kimi.moonshot.cn
       url: https://kimi.moonshot.cn/
       description: 月之暗面 Kimi。
     - title: 豆包
-      logo: https://icons.duckduckgo.com/ip3/doubao.com.ico
+      logo: https://favicon.im/doubao.com
       url: https://www.doubao.com/
       description: 字节跳动 AI 助手。
     - title: 通义千问
@@ -64,19 +120,19 @@
       url: https://tongyi.aliyun.com/
       description: 阿里通义千问。
     - title: 文心一言
-      logo: https://icons.duckduckgo.com/ip3/yiyan.baidu.com.ico
+      logo: https://favicon.im/yiyan.baidu.com
       url: https://yiyan.baidu.com/
       description: 百度文心一言。
     - title: 腾讯元宝
-      logo: https://icons.duckduckgo.com/ip3/yuanbao.tencent.com.ico
+      logo: https://favicon.im/yuanbao.tencent.com
       url: https://yuanbao.tencent.com/
       description: 腾讯 AI 助手。
     - title: 讯飞星火
-      logo: https://icons.duckduckgo.com/ip3/xinghuo.xfyun.cn.ico
+      logo: https://favicon.im/xinghuo.xfyun.cn
       url: https://xinghuo.xfyun.cn/
       description: 科大讯飞星火大模型。
     - title: 智谱清言
-      logo: https://icons.duckduckgo.com/ip3/chatglm.cn.ico
+      logo: https://favicon.im/chatglm.cn
       url: https://chatglm.cn/
       description: 智谱 AI 助手。
 
@@ -88,7 +144,7 @@
       url: https://mp.weixin.qq.com/
       description: 微信公众号内容与管理平台。
     - title: 微博
-      logo: https://icons.duckduckgo.com/ip3/weibo.com.ico
+      logo: https://favicon.im/weibo.com
       url: https://weibo.com/
       description: 新浪微博。
     - title: 抖音
@@ -96,7 +152,7 @@
       url: https://www.douyin.com/
       description: 抖音网页版。
     - title: 小红书
-      logo: https://icons.duckduckgo.com/ip3/xiaohongshu.com.ico
+      logo: https://favicon.im/xiaohongshu.com
       url: https://www.xiaohongshu.com/
       description: 小红书。
     - title: 知乎
@@ -108,31 +164,31 @@
       url: https://www.douban.com/
       description: 书影音与兴趣社区。
     - title: X
-      logo: https://icons.duckduckgo.com/ip3/x.com.ico
+      logo: https://favicon.im/x.com
       url: https://x.com/
       description: X 社交平台。
     - title: Instagram
-      logo: https://icons.duckduckgo.com/ip3/instagram.com.ico
+      logo: https://favicon.im/instagram.com
       url: https://www.instagram.com/
       description: 图片与短视频社交平台。
     - title: Facebook
-      logo: https://icons.duckduckgo.com/ip3/facebook.com.ico
+      logo: https://favicon.im/facebook.com
       url: https://www.facebook.com/
       description: 全球社交网络平台。
     - title: Threads
-      logo: https://icons.duckduckgo.com/ip3/threads.net.ico
+      logo: https://favicon.im/threads.net
       url: https://www.threads.net/
       description: Meta 旗下文字社交平台。
     - title: LinkedIn
-      logo: https://icons.duckduckgo.com/ip3/linkedin.com.ico
+      logo: https://favicon.im/linkedin.com
       url: https://www.linkedin.com/
       description: 职业社交网络。
     - title: Telegram
-      logo: https://icons.duckduckgo.com/ip3/web.telegram.org.ico
+      logo: https://favicon.im/web.telegram.org
       url: https://web.telegram.org/
       description: Telegram 网页版。
     - title: Discord
-      logo: https://icons.duckduckgo.com/ip3/discord.com.ico
+      logo: https://favicon.im/discord.com
       url: https://discord.com/app
       description: 社群聊天与语音平台。
 
@@ -140,27 +196,27 @@
   icon: fas fa-envelope
   links:
     - title: Gmail
-      logo: https://icons.duckduckgo.com/ip3/mail.google.com.ico
+      logo: https://favicon.im/mail.google.com
       url: https://mail.google.com/
       description: Google 邮箱。
     - title: Outlook
-      logo: https://icons.duckduckgo.com/ip3/outlook.live.com.ico
+      logo: https://favicon.im/outlook.live.com
       url: https://outlook.live.com/mail/
       description: Microsoft Outlook 邮箱。
     - title: Yahoo Mail
-      logo: https://icons.duckduckgo.com/ip3/mail.yahoo.com.ico
+      logo: https://favicon.im/mail.yahoo.com
       url: https://mail.yahoo.com/
       description: Yahoo 邮箱。
     - title: Proton Mail
-      logo: https://icons.duckduckgo.com/ip3/mail.proton.me.ico
+      logo: https://favicon.im/mail.proton.me
       url: https://mail.proton.me/
       description: 注重隐私与加密的邮箱服务。
     - title: iCloud Mail
-      logo: https://icons.duckduckgo.com/ip3/icloud.com.ico
+      logo: https://favicon.im/icloud.com
       url: https://www.icloud.com/mail/
       description: Apple iCloud 邮箱。
     - title: QQ 邮箱
-      logo: https://icons.duckduckgo.com/ip3/mail.qq.com.ico
+      logo: https://favicon.im/mail.qq.com
       url: https://mail.qq.com/
       description: 腾讯 QQ 邮箱。
     - title: 163 邮箱
@@ -176,7 +232,7 @@
       url: https://mail.sina.com.cn/
       description: 新浪邮箱。
     - title: 阿里邮箱
-      logo: https://icons.duckduckgo.com/ip3/mail.aliyun.com.ico
+      logo: https://favicon.im/mail.aliyun.com
       url: https://mail.aliyun.com/
       description: 阿里邮箱。
 
@@ -184,7 +240,7 @@
   icon: fas fa-pen-nib
   links:
     - title: WPS 便签
-      logo: https://icons.duckduckgo.com/ip3/note.wps.cn.ico
+      logo: https://favicon.im/note.wps.cn
       url: https://note.wps.cn/
       description: WPS 便签。
     - title: WPS 云文档
@@ -192,27 +248,27 @@
       url: https://www.kdocs.cn/
       description: 金山文档与在线协作。
     - title: 语雀
-      logo: https://icons.duckduckgo.com/ip3/yuque.com.ico
+      logo: https://favicon.im/yuque.com
       url: https://www.yuque.com/
       description: 知识库与团队文档平台。
     - title: 飞书文档
-      logo: https://icons.duckduckgo.com/ip3/docs.feishu.cn.ico
+      logo: https://favicon.im/docs.feishu.cn
       url: https://docs.feishu.cn/
       description: 飞书在线文档。
     - title: 腾讯文档
-      logo: https://icons.duckduckgo.com/ip3/docs.qq.com.ico
+      logo: https://favicon.im/docs.qq.com
       url: https://docs.qq.com/
       description: 腾讯在线文档。
     - title: 石墨文档
-      logo: https://icons.duckduckgo.com/ip3/shimo.im.ico
+      logo: https://favicon.im/shimo.im
       url: https://shimo.im/
       description: 在线文档与协作。
     - title: 有道云笔记
-      logo: https://icons.duckduckgo.com/ip3/note.youdao.com.ico
+      logo: https://favicon.im/note.youdao.com
       url: https://note.youdao.com/
       description: 网易有道云笔记。
     - title: Notion
-      logo: https://icons.duckduckgo.com/ip3/notion.so.ico
+      logo: https://favicon.im/notion.so
       url: https://www.notion.so/
       description: 笔记、知识库与项目管理工具。
     - title: Evernote
@@ -220,15 +276,15 @@
       url: https://www.evernote.com/
       description: 海外笔记与资料管理工具。
     - title: OneNote
-      logo: https://icons.duckduckgo.com/ip3/onenote.com.ico
+      logo: https://favicon.im/onenote.com
       url: https://www.onenote.com/
       description: Microsoft OneNote。
     - title: Google Keep
-      logo: https://icons.duckduckgo.com/ip3/keep.google.com.ico
+      logo: https://favicon.im/keep.google.com
       url: https://keep.google.com/
       description: Google 便签。
     - title: Google Docs
-      logo: https://icons.duckduckgo.com/ip3/docs.google.com.ico
+      logo: https://favicon.im/docs.google.com
       url: https://docs.google.com/
       description: Google 在线文档。
     - title: Dropbox Paper
@@ -240,35 +296,35 @@
   icon: fas fa-language
   links:
     - title: Google 翻译
-      logo: https://icons.duckduckgo.com/ip3/translate.google.com.ico
+      logo: https://favicon.im/translate.google.com
       url: https://translate.google.com/
       description: Google 在线翻译。
     - title: DeepL
-      logo: https://icons.duckduckgo.com/ip3/deepl.com.ico
+      logo: https://favicon.im/deepl.com
       url: https://www.deepl.com/translator
       description: DeepL 翻译。
     - title: 百度翻译
-      logo: https://icons.duckduckgo.com/ip3/fanyi.baidu.com.ico
+      logo: https://favicon.im/fanyi.baidu.com
       url: https://fanyi.baidu.com/
       description: 百度在线翻译。
     - title: 有道翻译
-      logo: https://icons.duckduckgo.com/ip3/fanyi.youdao.com.ico
+      logo: https://favicon.im/fanyi.youdao.com
       url: https://fanyi.youdao.com/
       description: 网易有道翻译。
     - title: 必应翻译
-      logo: https://icons.duckduckgo.com/ip3/bing.com.ico
+      logo: https://favicon.im/bing.com
       url: https://www.bing.com/translator
       description: Microsoft Translator。
     - title: 腾讯交互翻译
-      logo: https://icons.duckduckgo.com/ip3/transmart.qq.com.ico
+      logo: https://favicon.im/transmart.qq.com
       url: https://transmart.qq.com/
       description: 腾讯 TranSmart。
     - title: 彩云小译
-      logo: https://icons.duckduckgo.com/ip3/fanyi.caiyunapp.com.ico
+      logo: https://favicon.im/fanyi.caiyunapp.com
       url: https://fanyi.caiyunapp.com/
       description: 彩云在线翻译。
     - title: Papago
-      logo: https://icons.duckduckgo.com/ip3/papago.naver.com.ico
+      logo: https://favicon.im/papago.naver.com
       url: https://papago.naver.com/
       description: Naver Papago 翻译。
 
@@ -276,15 +332,15 @@
   icon: fas fa-play-circle
   links:
     - title: YouTube
-      logo: https://icons.duckduckgo.com/ip3/youtube.com.ico
+      logo: https://favicon.im/youtube.com
       url: https://www.youtube.com/
       description: YouTube 视频平台。
     - title: 哔哩哔哩
-      logo: https://icons.duckduckgo.com/ip3/bilibili.com.ico
+      logo: https://favicon.im/bilibili.com
       url: https://www.bilibili.com/
       description: Bilibili 视频社区。
     - title: 腾讯视频
-      logo: https://icons.duckduckgo.com/ip3/v.qq.com.ico
+      logo: https://favicon.im/v.qq.com
       url: https://v.qq.com/
       description: 腾讯视频。
     - title: 爱奇艺
@@ -296,11 +352,11 @@
       url: https://www.youku.com/
       description: 优酷视频。
     - title: Netflix
-      logo: https://icons.duckduckgo.com/ip3/netflix.com.ico
+      logo: https://favicon.im/netflix.com
       url: https://www.netflix.com/
       description: 海外流媒体平台。
     - title: Twitch
-      logo: https://icons.duckduckgo.com/ip3/twitch.tv.ico
+      logo: https://favicon.im/twitch.tv
       url: https://www.twitch.tv/
       description: 直播与游戏内容平台。
 
@@ -308,7 +364,7 @@
   icon: fas fa-music
   links:
     - title: 网易云音乐
-      logo: https://icons.duckduckgo.com/ip3/music.163.com.ico
+      logo: https://favicon.im/music.163.com
       url: https://music.163.com/
       description: 网易云音乐。
     - title: QQ 音乐
@@ -320,31 +376,31 @@
       url: https://www.kugou.com/
       description: 酷狗音乐。
     - title: 酷我音乐
-      logo: https://icons.duckduckgo.com/ip3/kuwo.cn.ico
+      logo: https://favicon.im/kuwo.cn
       url: https://www.kuwo.cn/
       description: 酷我音乐。
     - title: Spotify
-      logo: https://icons.duckduckgo.com/ip3/open.spotify.com.ico
+      logo: https://favicon.im/open.spotify.com
       url: https://open.spotify.com/
       description: Spotify 音乐平台。
     - title: Apple Music
-      logo: https://icons.duckduckgo.com/ip3/music.apple.com.ico
+      logo: https://favicon.im/music.apple.com
       url: https://music.apple.com/
       description: Apple Music。
     - title: YouTube Music
-      logo: https://icons.duckduckgo.com/ip3/music.youtube.com.ico
+      logo: https://favicon.im/music.youtube.com
       url: https://music.youtube.com/
       description: YouTube Music。
     - title: SoundCloud
-      logo: https://icons.duckduckgo.com/ip3/soundcloud.com.ico
+      logo: https://favicon.im/soundcloud.com
       url: https://soundcloud.com/
       description: 音乐分享平台。
     - title: Bandcamp
-      logo: https://icons.duckduckgo.com/ip3/bandcamp.com.ico
+      logo: https://favicon.im/bandcamp.com
       url: https://bandcamp.com/
       description: 独立音乐平台。
     - title: Deezer
-      logo: https://icons.duckduckgo.com/ip3/deezer.com.ico
+      logo: https://favicon.im/deezer.com
       url: https://www.deezer.com/
       description: 全球音乐流媒体服务。
 
@@ -352,7 +408,7 @@
   icon: fas fa-hdd
   links:
     - title: 百度网盘
-      logo: https://icons.duckduckgo.com/ip3/pan.baidu.com.ico
+      logo: https://favicon.im/pan.baidu.com
       url: https://pan.baidu.com/
       description: 百度云存储服务。
     - title: 阿里云盘
@@ -360,47 +416,47 @@
       url: https://www.alipan.com/
       description: 阿里云盘。
     - title: 夸克网盘
-      logo: https://icons.duckduckgo.com/ip3/pan.quark.cn.ico
+      logo: https://favicon.im/pan.quark.cn
       url: https://pan.quark.cn/
       description: 夸克网盘。
     - title: 115 网盘
-      logo: https://icons.duckduckgo.com/ip3/115.com.ico
+      logo: https://favicon.im/115.com
       url: https://115.com/
       description: 115 网盘。
     - title: 迅雷云盘
-      logo: https://icons.duckduckgo.com/ip3/pan.xunlei.com.ico
+      logo: https://favicon.im/pan.xunlei.com
       url: https://pan.xunlei.com/
       description: 迅雷云盘。
     - title: 天翼云盘
-      logo: https://icons.duckduckgo.com/ip3/cloud.189.cn.ico
+      logo: https://favicon.im/cloud.189.cn
       url: https://cloud.189.cn/
       description: 中国电信天翼云盘。
     - title: 蓝奏云
-      logo: https://icons.duckduckgo.com/ip3/lanzou.com.ico
+      logo: https://favicon.im/lanzou.com
       url: https://www.lanzou.com/
       description: 文件分享网盘。
     - title: Google Drive
-      logo: https://icons.duckduckgo.com/ip3/drive.google.com.ico
+      logo: https://favicon.im/drive.google.com
       url: https://drive.google.com/
       description: Google 云端硬盘。
     - title: OneDrive
-      logo: https://icons.duckduckgo.com/ip3/onedrive.live.com.ico
+      logo: https://favicon.im/onedrive.live.com
       url: https://onedrive.live.com/
       description: Microsoft OneDrive。
     - title: Dropbox
-      logo: https://icons.duckduckgo.com/ip3/dropbox.com.ico
+      logo: https://favicon.im/dropbox.com
       url: https://www.dropbox.com/
       description: Dropbox 云存储。
     - title: MEGA
-      logo: https://icons.duckduckgo.com/ip3/mega.io.ico
+      logo: https://favicon.im/mega.io
       url: https://mega.io/
       description: 加密云存储。
     - title: Box
-      logo: https://icons.duckduckgo.com/ip3/box.com.ico
+      logo: https://favicon.im/box.com
       url: https://www.box.com/
       description: 企业云内容管理与存储。
     - title: pCloud
-      logo: https://icons.duckduckgo.com/ip3/pcloud.com.ico
+      logo: https://favicon.im/pcloud.com
       url: https://www.pcloud.com/
       description: 海外云存储服务。
 
@@ -408,35 +464,35 @@
   icon: fas fa-images
   links:
     - title: Unsplash
-      logo: https://icons.duckduckgo.com/ip3/unsplash.com.ico
+      logo: https://favicon.im/unsplash.com
       url: https://unsplash.com/
       description: 免费高质量摄影图片。
     - title: Pexels
-      logo: https://icons.duckduckgo.com/ip3/pexels.com.ico
+      logo: https://favicon.im/pexels.com
       url: https://www.pexels.com/
       description: 免费图片与视频素材。
     - title: Pixabay
-      logo: https://icons.duckduckgo.com/ip3/pixabay.com.ico
+      logo: https://favicon.im/pixabay.com
       url: https://pixabay.com/
       description: 免费图片、插画与视频素材。
     - title: Freepik
-      logo: https://icons.duckduckgo.com/ip3/freepik.com.ico
+      logo: https://favicon.im/freepik.com
       url: https://www.freepik.com/
       description: 图片、矢量与设计素材。
     - title: StockSnap
-      logo: https://icons.duckduckgo.com/ip3/stocksnap.io.ico
+      logo: https://favicon.im/stocksnap.io
       url: https://stocksnap.io/
       description: 免费摄影图片。
     - title: Burst
-      logo: https://icons.duckduckgo.com/ip3/shopify.com.ico
+      logo: https://favicon.im/shopify.com
       url: https://www.shopify.com/stock-photos
       description: Shopify 免费图库。
     - title: Gratisography
-      logo: https://icons.duckduckgo.com/ip3/gratisography.com.ico
+      logo: https://favicon.im/gratisography.com
       url: https://gratisography.com/
       description: 免费创意图库。
     - title: Life of Pix
-      logo: https://icons.duckduckgo.com/ip3/lifeofpix.com.ico
+      logo: https://favicon.im/lifeofpix.com
       url: https://www.lifeofpix.com/
       description: 免费摄影图库。
 
@@ -444,35 +500,35 @@
   icon: fas fa-globe
   links:
     - title: Namecheap
-      logo: https://icons.duckduckgo.com/ip3/namecheap.com.ico
+      logo: https://favicon.im/namecheap.com
       url: https://www.namecheap.com/
       description: 域名注册与主机服务。
     - title: Porkbun
-      logo: https://icons.duckduckgo.com/ip3/porkbun.com.ico
+      logo: https://favicon.im/porkbun.com
       url: https://porkbun.com/
       description: 域名注册商。
     - title: Cloudflare Registrar
-      logo: https://icons.duckduckgo.com/ip3/cloudflare.com.ico
+      logo: https://favicon.im/cloudflare.com
       url: https://www.cloudflare.com/products/registrar/
       description: Cloudflare 域名注册。
     - title: GoDaddy
-      logo: https://icons.duckduckgo.com/ip3/godaddy.com.ico
+      logo: https://favicon.im/godaddy.com
       url: https://www.godaddy.com/
       description: 域名注册与网站服务。
     - title: Spaceship
-      logo: https://icons.duckduckgo.com/ip3/spaceship.com.ico
+      logo: https://favicon.im/spaceship.com
       url: https://www.spaceship.com/
       description: Namecheap 旗下域名与网站服务。
     - title: Dynadot
-      logo: https://icons.duckduckgo.com/ip3/dynadot.com.ico
+      logo: https://favicon.im/dynadot.com
       url: https://www.dynadot.com/
       description: 域名注册与管理。
     - title: NameSilo
-      logo: https://icons.duckduckgo.com/ip3/namesilo.com.ico
+      logo: https://favicon.im/namesilo.com
       url: https://www.namesilo.com/
       description: 域名注册商。
     - title: 阿里云域名
-      logo: https://icons.duckduckgo.com/ip3/wanwang.aliyun.com.ico
+      logo: https://favicon.im/wanwang.aliyun.com
       url: https://wanwang.aliyun.com/
       description: 阿里云域名服务。
     - title: 腾讯云域名
@@ -488,7 +544,7 @@
   icon: fas fa-server
   links:
     - title: CloudCone
-      logo: https://icons.duckduckgo.com/ip3/cloudcone.com.ico
+      logo: https://favicon.im/cloudcone.com
       url: https://cloudcone.com/
       description: CloudCone 云服务器。
     - title: Vultr
@@ -496,23 +552,23 @@
       url: https://www.vultr.com/
       description: 全球云服务器平台。
     - title: DigitalOcean
-      logo: https://icons.duckduckgo.com/ip3/digitalocean.com.ico
+      logo: https://favicon.im/digitalocean.com
       url: https://www.digitalocean.com/
       description: 云服务器与开发者云平台。
     - title: Linode
-      logo: https://icons.duckduckgo.com/ip3/linode.com.ico
+      logo: https://favicon.im/linode.com
       url: https://www.linode.com/
       description: Akamai Linode 云服务器。
     - title: Hetzner
-      logo: https://icons.duckduckgo.com/ip3/hetzner.com.ico
+      logo: https://favicon.im/hetzner.com
       url: https://www.hetzner.com/
       description: 欧洲云服务器与独立服务器。
     - title: OVHcloud
-      logo: https://icons.duckduckgo.com/ip3/ovhcloud.com.ico
+      logo: https://favicon.im/ovhcloud.com
       url: https://www.ovhcloud.com/
       description: 欧洲云计算与服务器服务商。
     - title: RackNerd
-      logo: https://icons.duckduckgo.com/ip3/racknerd.com.ico
+      logo: https://favicon.im/racknerd.com
       url: https://www.racknerd.com/
       description: VPS 与独立服务器服务商。
     - title: BandwagonHost
@@ -520,23 +576,23 @@
       url: https://bandwagonhost.com/
       description: 搬瓦工 VPS。
     - title: Hostinger VPS
-      logo: https://icons.duckduckgo.com/ip3/hostinger.com.ico
+      logo: https://favicon.im/hostinger.com
       url: https://www.hostinger.com/vps-hosting
       description: Hostinger VPS 主机。
     - title: AWS Lightsail
-      logo: https://icons.duckduckgo.com/ip3/aws.amazon.com.ico
+      logo: https://favicon.im/aws.amazon.com
       url: https://aws.amazon.com/lightsail/
       description: AWS 简化云服务器。
     - title: Oracle Cloud
-      logo: https://icons.duckduckgo.com/ip3/oracle.com.ico
+      logo: https://favicon.im/oracle.com
       url: https://www.oracle.com/cloud/
       description: Oracle 云服务。
     - title: 阿里云 ECS
-      logo: https://icons.duckduckgo.com/ip3/aliyun.com.ico
+      logo: https://favicon.im/aliyun.com
       url: https://www.aliyun.com/product/ecs
       description: 阿里云云服务器 ECS。
     - title: 腾讯云 CVM
-      logo: https://icons.duckduckgo.com/ip3/cloud.tencent.com.ico
+      logo: https://favicon.im/cloud.tencent.com
       url: https://cloud.tencent.com/product/cvm
       description: 腾讯云云服务器。
 
@@ -544,23 +600,23 @@
   icon: fas fa-rocket
   links:
     - title: Vercel
-      logo: https://icons.duckduckgo.com/ip3/vercel.com.ico
+      logo: https://favicon.im/vercel.com
       url: https://vercel.com/
       description: 前端应用与静态网站托管。
     - title: Netlify
-      logo: https://icons.duckduckgo.com/ip3/netlify.com.ico
+      logo: https://favicon.im/netlify.com
       url: https://www.netlify.com/
       description: 静态网站与前端应用托管。
     - title: Cloudflare Pages
-      logo: https://icons.duckduckgo.com/ip3/pages.cloudflare.com.ico
+      logo: https://favicon.im/pages.cloudflare.com
       url: https://pages.cloudflare.com/
       description: Cloudflare 静态网站托管。
     - title: GitHub Pages
-      logo: https://icons.duckduckgo.com/ip3/github.com.ico
+      logo: https://favicon.im/github.com
       url: https://pages.github.com/
       description: GitHub 免费静态网站托管。
     - title: GitLab Pages
-      logo: https://icons.duckduckgo.com/ip3/gitlab.com.ico
+      logo: https://favicon.im/gitlab.com
       url: https://docs.gitlab.com/user/project/pages/
       description: GitLab 静态网站托管。
     - title: Render
@@ -568,15 +624,15 @@
       url: https://render.com/
       description: Web 服务与静态站点托管。
     - title: Railway
-      logo: https://icons.duckduckgo.com/ip3/railway.com.ico
+      logo: https://favicon.im/railway.com
       url: https://railway.com/
       description: 应用部署与托管平台。
     - title: Firebase Hosting
-      logo: https://icons.duckduckgo.com/ip3/firebase.google.com.ico
+      logo: https://favicon.im/firebase.google.com
       url: https://firebase.google.com/products/hosting
       description: Google Firebase 静态与 Web 应用托管。
     - title: Surge
-      logo: https://icons.duckduckgo.com/ip3/surge.sh.ico
+      logo: https://favicon.im/surge.sh
       url: https://surge.sh/
       description: 静态网站发布工具。
 
@@ -584,27 +640,27 @@
   icon: fas fa-cloud
   links:
     - title: Cloudflare
-      logo: https://icons.duckduckgo.com/ip3/cloudflare.com.ico
+      logo: https://favicon.im/cloudflare.com
       url: https://www.cloudflare.com/
       description: Cloudflare 网络与安全服务。
     - title: 阿里云
-      logo: https://icons.duckduckgo.com/ip3/aliyun.com.ico
+      logo: https://favicon.im/aliyun.com
       url: https://www.aliyun.com/
       description: 阿里云。
     - title: 腾讯云
-      logo: https://icons.duckduckgo.com/ip3/cloud.tencent.com.ico
+      logo: https://favicon.im/cloud.tencent.com
       url: https://cloud.tencent.com/
       description: 腾讯云。
     - title: AWS
-      logo: https://icons.duckduckgo.com/ip3/aws.amazon.com.ico
+      logo: https://favicon.im/aws.amazon.com
       url: https://aws.amazon.com/
       description: Amazon Web Services。
     - title: Google Cloud
-      logo: https://icons.duckduckgo.com/ip3/cloud.google.com.ico
+      logo: https://favicon.im/cloud.google.com
       url: https://cloud.google.com/
       description: Google Cloud。
     - title: Microsoft Azure
-      logo: https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico
+      logo: https://favicon.im/azure.microsoft.com
       url: https://azure.microsoft.com/
       description: Microsoft Azure。
 
@@ -612,19 +668,19 @@
   icon: fas fa-code
   links:
     - title: VS Code
-      logo: https://icons.duckduckgo.com/ip3/code.visualstudio.com.ico
+      logo: https://favicon.im/code.visualstudio.com
       url: https://code.visualstudio.com/
       description: Microsoft 代码编辑器。
     - title: Cursor
-      logo: https://icons.duckduckgo.com/ip3/cursor.com.ico
+      logo: https://favicon.im/cursor.com
       url: https://cursor.com/
       description: AI 代码编辑器。
     - title: JetBrains
-      logo: https://icons.duckduckgo.com/ip3/jetbrains.com.ico
+      logo: https://favicon.im/jetbrains.com
       url: https://www.jetbrains.com/
       description: JetBrains 开发工具。
     - title: Replit
-      logo: https://icons.duckduckgo.com/ip3/replit.com.ico
+      logo: https://favicon.im/replit.com
       url: https://replit.com/
       description: 在线开发环境。
     - title: StackBlitz
@@ -632,23 +688,23 @@
       url: https://stackblitz.com/
       description: 在线前端开发环境。
     - title: CodePen
-      logo: https://icons.duckduckgo.com/ip3/codepen.io.ico
+      logo: https://favicon.im/codepen.io
       url: https://codepen.io/
       description: 前端代码演示平台。
     - title: JSFiddle
-      logo: https://icons.duckduckgo.com/ip3/jsfiddle.net.ico
+      logo: https://favicon.im/jsfiddle.net
       url: https://jsfiddle.net/
       description: 在线前端代码调试。
     - title: Docker Hub
-      logo: https://icons.duckduckgo.com/ip3/hub.docker.com.ico
+      logo: https://favicon.im/hub.docker.com
       url: https://hub.docker.com/
       description: Docker 镜像仓库。
     - title: npm
-      logo: https://icons.duckduckgo.com/ip3/npmjs.com.ico
+      logo: https://favicon.im/npmjs.com
       url: https://www.npmjs.com/
       description: JavaScript 包管理平台。
     - title: PyPI
-      logo: https://icons.duckduckgo.com/ip3/pypi.org.ico
+      logo: https://favicon.im/pypi.org
       url: https://pypi.org/
       description: Python 包索引。
 
@@ -656,27 +712,27 @@
   icon: fab fa-github
   links:
     - title: GitHub
-      logo: https://icons.duckduckgo.com/ip3/github.com.ico
+      logo: https://favicon.im/github.com
       url: https://github.com/
       description: 全球代码托管与协作平台。
     - title: GitLab
-      logo: https://icons.duckduckgo.com/ip3/gitlab.com.ico
+      logo: https://favicon.im/gitlab.com
       url: https://gitlab.com/
       description: DevOps 与代码托管平台。
     - title: Gitee
-      logo: https://icons.duckduckgo.com/ip3/gitee.com.ico
+      logo: https://favicon.im/gitee.com
       url: https://gitee.com/
       description: 国内代码托管平台。
     - title: Bitbucket
-      logo: https://icons.duckduckgo.com/ip3/bitbucket.org.ico
+      logo: https://favicon.im/bitbucket.org
       url: https://bitbucket.org/
       description: Atlassian 代码托管平台。
     - title: Codeberg
-      logo: https://icons.duckduckgo.com/ip3/codeberg.org.ico
+      logo: https://favicon.im/codeberg.org
       url: https://codeberg.org/
       description: 非营利开源代码托管平台。
     - title: SourceForge
-      logo: https://icons.duckduckgo.com/ip3/sourceforge.net.ico
+      logo: https://favicon.im/sourceforge.net
       url: https://sourceforge.net/
       description: 开源软件托管平台。
 
@@ -684,15 +740,15 @@
   icon: fas fa-comments
   links:
     - title: V2EX
-      logo: https://icons.duckduckgo.com/ip3/v2ex.com.ico
+      logo: https://favicon.im/v2ex.com
       url: https://www.v2ex.com/
       description: 创意工作者与开发者社区。
     - title: Stack Overflow
-      logo: https://icons.duckduckgo.com/ip3/stackoverflow.com.ico
+      logo: https://favicon.im/stackoverflow.com
       url: https://stackoverflow.com/
       description: 程序员问答社区。
     - title: Hacker News
-      logo: https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico
+      logo: https://favicon.im/news.ycombinator.com
       url: https://news.ycombinator.com/
       description: 技术创业与开发者新闻社区。
     - title: 掘金
@@ -708,14 +764,14 @@
       url: https://www.csdn.net/
       description: 中文开发者内容社区。
     - title: Linux.do
-      logo: https://icons.duckduckgo.com/ip3/linux.do.ico
+      logo: https://favicon.im/linux.do
       url: https://linux.do/
       description: 技术交流社区。
     - title: LowEndTalk
-      logo: https://icons.duckduckgo.com/ip3/lowendtalk.com.ico
+      logo: https://favicon.im/lowendtalk.com
       url: https://lowendtalk.com/
       description: VPS 与主机讨论社区。
     - title: HostLoc
-      logo: https://icons.duckduckgo.com/ip3/hostloc.com.ico
+      logo: https://favicon.im/hostloc.com
       url: https://hostloc.com/
       description: 主机与服务器交流论坛。
