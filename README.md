@@ -23,7 +23,7 @@
 进入项目目录：
 
 ```powershell
-cd F:\www\WebStack
+cd your-project-directory
 ```
 
 启动本地预览：
@@ -40,7 +40,7 @@ cd F:\www\WebStack
 
 编辑文件：
 
-[`data/webstack.yml`](/F:/www/WebStack/data/webstack.yml)
+[`data/webstack.yml`](data/webstack.yml)
 
 ### 新增网站示例
 
@@ -122,7 +122,7 @@ https://favicon.im/deepseek.com
 
 如果在线图标不正常，可以把 `.svg` 或 `.png` 文件放到：
 
-[`themes/WebStack-Hugo/static/assets/images/logos/`](/F:/www/WebStack/themes/WebStack-Hugo/static/assets/images/logos)
+[`themes/WebStack-Hugo/static/assets/images/logos/`](themes/WebStack-Hugo/static/assets/images/logos/)
 
 然后这样引用：
 
@@ -172,7 +172,7 @@ git push origin main
 
 生成结果输出到：
 
-[`public/`](/F:/www/WebStack/public)
+[`public/`](public/)
 
 这个目录就是最终部署文件。
 
